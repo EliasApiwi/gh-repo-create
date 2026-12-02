@@ -30,7 +30,7 @@ power factor, slip and the V/f operating point all follow the real machine.
 ## 2. Repository layout
 
 ```
-industrial-motor-pid-and-scada-simulator/
+.
 ├── app.py                    # Streamlit SCADA/HMI (operator desk, trends, alarms)
 ├── motor_model.py            # InductionMotor + ConveyorLoad (electrical, mechanical, thermal)
 ├── controller.py             # PIDController, VfdProfile, SafetyInterlock, DriveController
@@ -293,7 +293,8 @@ The simulator mirrors the field wiring of the real installation.
 Requires Python 3.10+ (tested on 3.14 with Streamlit 1.67).
 
 ```bash
-cd industrial-motor-pid-and-scada-simulator
+git clone https://github.com/EliasApiwi/gh-repo-create.git
+cd gh-repo-create
 python3 -m venv .venv && source .venv/bin/activate    # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 streamlit run app.py
