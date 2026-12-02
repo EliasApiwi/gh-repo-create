@@ -78,6 +78,9 @@ CSS = """
   button[kind="primary"] p, [data-testid="stBaseButton-primary"] p,
   button[kind="primary"], [data-testid="stBaseButton-primary"] {
      color:#06121a !important; font-weight:600;}
+  .stButton button:disabled {opacity:1 !important; background:#163024 !important;
+                             border:1px solid #24483a !important;}
+  .stButton button:disabled p {color:#a9c3b4 !important;}
   div[data-testid="stSlider"] div[data-baseweb="slider"] {color:#c3d2df !important;}
   div[data-testid="stSlider"] div[data-baseweb="slider"] * {color:#c3d2df !important;}
   [data-testid="stSliderThumbValue"], [data-testid="stTickBarMin"],
