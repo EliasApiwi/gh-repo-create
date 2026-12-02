@@ -476,7 +476,7 @@ with p2, st.container(border=True, key="events"):
         unsafe_allow_html=True,
     )
 
-with st.expander("PID tuning, drive profile and protection settings"):
+with st.expander("PID tuning, drive profile and protection settings", expanded=True):
     t1, t2 = st.columns(2)
     with t1:
         st.markdown('<div class="cap">PID controller</div>', unsafe_allow_html=True)
