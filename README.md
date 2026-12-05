@@ -1,5 +1,9 @@
 # Industrial Motor + Conveyor Drive Simulator
 
+![CI](https://github.com/iliasskjaja/industrial-motor-conveyor-drive-simulator/actions/workflows/ci.yml/badge.svg)
+![python](https://img.shields.io/badge/python-3.10%2B-blue)
+![license](https://img.shields.io/badge/license-MIT-green)
+
 Engineering-grade simulation of a **400 V, 50 Hz, 7.5 kW, 4-pole squirrel-cage
 induction motor** driving an industrial conveyor through a **variable frequency
 drive (VFD)**, with closed-loop PID speed control, a first-order winding thermal
@@ -293,8 +297,8 @@ The simulator mirrors the field wiring of the real installation.
 Requires Python 3.10+ (tested on 3.14 with Streamlit 1.67).
 
 ```bash
-git clone https://github.com/iliasskjaja/gh-repo-create.git
-cd gh-repo-create
+git clone https://github.com/iliasskjaja/industrial-motor-conveyor-drive-simulator.git
+cd industrial-motor-conveyor-drive-simulator
 python3 -m venv .venv && source .venv/bin/activate    # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 streamlit run app.py
