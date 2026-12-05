@@ -293,7 +293,7 @@ The simulator mirrors the field wiring of the real installation.
 Requires Python 3.10+ (tested on 3.14 with Streamlit 1.67).
 
 ```bash
-git clone https://github.com/EliasApiwi/gh-repo-create.git
+git clone https://github.com/iliasskjaja/gh-repo-create.git
 cd gh-repo-create
 python3 -m venv .venv && source .venv/bin/activate    # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
